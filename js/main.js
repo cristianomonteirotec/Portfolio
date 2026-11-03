@@ -1,13 +1,13 @@
 'use strict';
 
-// Bootstrap handles layout, modals, the menu and accordions. No custom CSS.
+// Bootstrap handles modals, navigation collapse and accordions.
 document.getElementById('anoAtual').textContent = new Date().getFullYear();
 
 const form = document.getElementById('formularioContacto');
 const preparedMessage = document.getElementById('emailPreparado');
 const result = document.getElementById('resultadoContacto');
 const copyStatus = document.getElementById('estadoCopia');
-const recipient = 'cristiano.monteiro.2025091@my.istec.pt';
+const recipient = 'cristiano.monteiro.tec@gmail.com';
 
 // Keep native HTML validation as a fallback when JavaScript is unavailable.
 form.noValidate = true;
@@ -63,5 +63,23 @@ document.querySelectorAll('#menuPrincipal a[href^="#"]').forEach((link) => {
     if (window.bootstrap && getComputedStyle(toggler).display !== 'none') {
       bootstrap.Collapse.getOrCreateInstance(menu, { toggle: false }).hide();
     }
+  });
+});
+
+// Keep filters available to keyboard and assistive technology users.
+document.querySelectorAll('[data-filter]').forEach((button) => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('[data-filter]').forEach((item) => {
+      const selected = item === button;
+      item.classList.toggle('active', selected);
+      item.setAttribute('aria-pressed', String(selected));
+    });
+    let visible = 0;
+    document.querySelectorAll('.project-item').forEach((project) => {
+      const show = button.dataset.filter === 'all' || button.dataset.filter === project.dataset.category;
+      project.hidden = !show;
+      if (show) visible++;
+    });
+    document.getElementById('estadoProjetos').textContent = visible === 1 ? '1 projeto apresentado.' : visible + ' projetos apresentados.';
   });
 });
