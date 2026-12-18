@@ -8,7 +8,7 @@ Run `python -m http.server 8765 --bind 127.0.0.1` from this directory, then open
 
 ## Updating the site
 
-- The homepage is in `index.html`. The two featured projects have standalone pages in `keep-of-the-damned.html` and `tilt-maze.html`. Shared styles and interactions are in `portfolio.css` and `portfolio.js`.
+- The homepage is in `index.html`. The two featured projects have standalone pages in `keep-of-the-damned.html` and `tilt-maze.html`. Shared styles and interactions are in `portfolio.css` and `portfolio.js`. `theme.js` applies the stored light/dark preference before rendering, or uses the visitor’s system setting.
 - Write English directly in the markup and add European Portuguese in the corresponding `data-pt` attribute on the text span. Keep each translated span text-only. Check both CV files when updating content.
 - The homepage plays a muted version of the original dungeon loop. The poster appears until playback starts. Reduced motion and data saving prevent automatic playback.
 - The tower viewer loads `images/tower.glb` from the Godot project. Its mesh reader in `tower.js` expects this particular export. Update the still and check the upgrade toggle if the model changes.

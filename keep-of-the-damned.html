@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Keep of the Damned · Cristiano Monteiro</title>
   <meta name="description" content="Solo 3D tower defense prototype built in Godot 4 for Windows and Android. See the combat systems and interactive tower model.">
-  <link rel="stylesheet" href="portfolio.css">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="portfolio.css?v=2">
   <script defer src="portfolio.js"></script>
   <script defer src="tower.js"></script>
 </head>
@@ -14,7 +15,13 @@
 <header class="wrap">
   <a class="brand" href="index.html"><svg aria-hidden="true" width="47" height="26" viewBox="0 0 47 26"><path fill="currentColor" d="M0 2h14v5H5v12h9v5H0zm17 0h5l6 9 6-9h5v22h-5V11l-6 9-6-9v13h-5z"/><path fill="var(--blue)" d="M42 19h5v5h-5z"/></svg>Cristiano Monteiro</a>
   <nav><a href="index.html#work"><span data-pt="Projetos">Work</span></a><a href="index.html#multimedia"><span data-pt="Multimédia">Multimedia</span></a><a href="index.html#about"><span data-pt="Sobre mim">About</span></a></nav>
-  <div class="langs"><button lang="en" aria-label="English" aria-pressed="true">EN</button><button lang="pt-PT" aria-label="Português" aria-pressed="false">PT</button></div>
+  <div class="preferences">
+    <div class="langs"><button lang="en" aria-label="English" aria-pressed="true">EN</button><button lang="pt-PT" aria-label="Português" aria-pressed="false">PT</button></div>
+    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+      <svg class="moon-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
+      <svg class="sun-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+    </button>
+  </div>
   <a class="btn git" href="#contact"><span data-pt="Contacto">Get in touch</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 </header>
 <main id="main" class="wrap">
