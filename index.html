@@ -1,193 +1,100 @@
-<!DOCTYPE html>
-<html lang="pt-PT" data-bs-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portefólio de Cristiano Monteiro. Desenvolvimento de aplicações, jogos e experiências digitais, com uma base em Multimédia.">
-  <meta name="theme-color" content="#100d18">
-  <title>Cristiano Monteiro — Desenvolvimento & Multimédia</title>
-  <link rel="icon" href="images/icons8-portfolio-32.png" type="image/png">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
+  <title>Cristiano Monteiro · Games & mobile apps</title>
+  <meta name="description" content="Game and mobile development by Cristiano Monteiro, an ISTEC Porto student working with Godot, Flutter and Blender.">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="tower.js"></script>
 </head>
 <body id="top">
-  <a class="visually-hidden-focusable btn btn-primary position-absolute top-0 start-0 m-3 z-3" href="#conteudo">Saltar para o conteúdo</a>
-
-  <header class="site-header border-bottom border-secondary-subtle">
-    <nav class="navbar navbar-expand-lg py-3" aria-label="Navegação principal">
-      <div class="container">
-        <a class="navbar-brand d-flex align-items-center gap-3" href="#top" aria-label="Cristiano Monteiro — início">
-          <span class="brand-mark">CM<span>_</span></span>
-          <span class="fs-6 fw-semibold">Cristiano Monteiro</span>
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegação">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="menuPrincipal">
-          <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center pt-3 pt-lg-0">
-            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre mim</a></li>
-            <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
-            <li class="nav-item"><a class="nav-link" href="#percurso">Percurso</a></li>
-            <li class="nav-item"><a class="btn btn-outline-primary px-4" href="#contacto">Iniciar conversa <span aria-hidden="true">↗</span></a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
-
-  <main id="conteudo">
-
-    <section class="hero-section" aria-labelledby="tituloPrincipal">
-      <div class="container position-relative">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6 hero-copy">
-            <p class="eyebrow"><span class="status-light" aria-hidden="true"></span> GAME DEV / MOBILE / MULTIMÉDIA</p>
-            <h1 id="tituloPrincipal">Crio código.<br>Dou vida a<br><span class="accent-word">mundos.</span></h1>
-            <p class="hero-description">Sou o Cristiano. Entre mecânicas, pixels e linhas de código, transformo ideias em experiências que apetece explorar.</p>
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <a class="btn btn-primary btn-lg px-4" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
-              <a class="btn btn-outline-light btn-lg px-4" href="#sobre">Conhecer o player <span aria-hidden="true">↓</span></a>
-            </div>
-            <div class="hero-meta"><span>PORTO, PT</span><span aria-hidden="true">/</span><span>ESTUDANTE & CRIADOR</span></div>
-          </div>
-          <div class="col-lg-6">
-            <figure class="scene-window mb-0">
-              <div class="scene-toolbar"><span><i></i><i></i><i></i></span><span>world_in_progress.scene</span><span aria-hidden="true">⌘</span></div>
-              <div class="scene-viewport">
-                <div class="viewport-label"><span class="status-light" aria-hidden="true"></span> PERSPECTIVE <span class="ms-2">3D</span></div>
-                <img src="images/dev-world.svg" width="640" height="520" alt="Ilustração de um pequeno castelo low-poly roxo sobre uma ilha flutuante, num cenário de desenvolvimento de jogos" fetchpriority="high">
-                <span class="axis-label" aria-hidden="true">Y ↑<br><span>Z ↙ &nbsp; X →</span></span>
-                <div class="scene-note"><span aria-hidden="true">◇</span><div>Uma ideia. Infinitas possibilidades.<small>CONCEITO VISUAL / GAME DEVELOPMENT</small></div></div>
-              </div>
-              <figcaption class="scene-bottom"><span><span class="status-light" aria-hidden="true"></span> CURIOSIDADE SEMPRE ATIVA</span><span>BUILD. PLAY. REPEAT.</span></figcaption>
-            </figure>
-          </div>
-        </div>
-        <a class="scroll-cue" href="#projetos"><span aria-hidden="true">↓</span> SCROLL TO EXPLORE</a>
-      </div>
-    </section>
-    <div class="toolkit-strip">
-      <div class="container toolkit-inner"><span class="toolkit-label">NO MEU TOOLKIT <span aria-hidden="true">→</span></span><span>Godot <b>/</b> GDScript</span><span>Flutter <b>/</b> Dart</span><span>Flame <b>/</b> Forge2D</span><span>Blender</span><span>HTML <b>/</b> Bootstrap</span></div>
+<a class="skip" href="#main"><span data-pt="Saltar para o conteúdo">Skip to content</span></a>
+<header class="wrap">
+  <a class="brand" href="#top"><svg aria-hidden="true" width="47" height="26" viewBox="0 0 47 26"><path fill="currentColor" d="M0 2h14v5H5v12h9v5H0zm17 0h5l6 9 6-9h5v22h-5V11l-6 9-6-9v13h-5z"/><path fill="var(--blue)" d="M42 19h5v5h-5z"/></svg>Cristiano Monteiro</a>
+  <nav><a href="#work"><span data-pt="Projetos">Work</span></a><a href="#multimedia"><span data-pt="Multimédia">Multimedia</span></a><a href="#about"><span data-pt="Sobre mim">About</span></a></nav>
+  <div class="langs"><button lang="en" aria-label="English" aria-pressed="true">EN</button><button lang="pt-PT" aria-label="Português" aria-pressed="false">PT</button></div>
+  <a class="btn git" href="#contact"><span data-pt="Contacto">Get in touch</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main id="main" class="wrap">
+<section class="hero">
+  <div>
+    <div class="eyebrow status"><span data-pt="Disponível para estágio">Open to internships</span> <span>/ Porto, PT</span></div>
+    <h1><span data-pt="Crio jogos">I build games</span><br><em><span data-pt="e apps móveis.">&amp; mobile apps.</span></em></h1>
+    <p><span data-pt="Sou o Cristiano. Estudo Desenvolvimento para Dispositivos Móveis no ISTEC Porto. Tenho formação em multimédia e trabalho com Godot e Flutter.">I’m Cristiano. I study mobile development at ISTEC Porto and bring a background in multimedia to my work in Godot and Flutter.</span></p>
+    <div class="actions"><a class="btn primary" data-cv href="images/Cristiano-Monteiro-EN.pdf" download><span data-pt="Obter CV">Get CV</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v14m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></a><a class="btn git" href="https://github.com/cristianomonteirotec"><svg viewBox="0 0 48 48" width="19" height="19" aria-hidden="true"><use href="images/tools.svg#github"/></svg>GitHub</a><a class="btn in" href="https://www.linkedin.com/in/cristiano-monteiro-3b4a32410/"><b aria-hidden="true">in</b>LinkedIn</a><a class="btn" href="mailto:cristiano.monteiro.tec@gmail.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h20v14H2zm0 0 10 8L22 5"/></svg>Email</a></div>
+  </div>
+  <div class="scene">
+    <video muted loop playsinline poster="images/dungeon.webp" preload="none" width="1630" height="544" aria-label="Cristiano Monteiro · Pixel art" data-src="images/dungeon.mp4"></video>
+    <div class="controls" hidden><button id="play"><span data-pt="Reproduzir">Play animation</span></button><progress max="10" value="0" aria-hidden="true"></progress><small>00 / 10 s</small></div>
+  </div>
+</section>
+<section class="skills">
+  <h2><span data-pt="Ferramentas que utilizo">Tools I use</span></h2>
+  <div class="tools">
+  <div><h3><span data-pt="Jogos">Game development</span></h3><div class="icons"><a href="keep-of-the-damned.html"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#godot"/></svg>Godot</a><a href="keep-of-the-damned.html#systems"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#gdscript"/></svg>GDScript</a></div>Flame · Forge2D · Tiled</div>
+  <div><h3><span data-pt="Mobile e programação">Mobile & programming</span></h3><div class="icons"><a href="tilt-maze.html"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#flutter"/></svg>Flutter</a><a href="tilt-maze.html#levels"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#dart"/></svg>Dart</a></div>JavaScript · HTML · CSS</div>
+  <div><h3><span data-pt="Backend e dados">Backend & data</span></h3><div class="icons"><a href="tilt-maze.html#times"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#firebase"/></svg>Firebase</a></div>Authentication · Firestore</div>
+  <div><h3><span data-pt="3D e multimédia">3D & multimedia</span></h3><div class="icons"><a href="#multimedia"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#blender"/></svg>Blender</a></div>Photoshop · After Effects</div>
+  <div><h3><span data-pt="Controlo de versões">Version control</span></h3><div class="icons"><a href="https://github.com/cristianomonteirotec"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#git"/></svg>Git</a><a href="https://github.com/cristianomonteirotec"><svg width="25" height="25" aria-hidden="true"><use href="images/tools.svg#github"/></svg>GitHub</a></div>GitHub Desktop</div>
+  </div>
+</section>
+<section id="work">
+  <div class="row"><h2><span data-pt="Projetos em destaque">Selected work</span></h2><a class="link" href="https://github.com/cristianomonteirotec?tab=repositories"><span data-pt="Todos no GitHub">All projects on GitHub</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+  <div class="grid">
+    <a class="project" href="keep-of-the-damned.html">
+      <div class="art keep"><img src="images/fortress.webp" width="940" height="857" alt=""></div>
+      <div class="eyebrow">Solo / Godot / <span data-pt="v0.5 em desenvolvimento">v0.5 in development</span></div>
+      <h3>Keep of the Damned <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+      <p><span data-pt="Um protótipo de defesa por torres em 3D para Windows e Android. Modelei as torres no Blender e desenvolvi os sistemas de combate, vagas e melhorias.">A 3D tower defense prototype for Windows and Android. I modelled the towers in Blender and built the combat, wave and upgrade systems.</span></p>
+    </a>
+    <a class="project" href="tilt-maze.html">
+      <div class="art tilt"><img src="images/tilt-maze.webp" width="1386" height="640" alt=""></div>
+      <div class="eyebrow"><span data-pt="Equipa">Team</span> / Flutter + Flame / Android</div>
+      <h3 class="game-name"><img class="game-icon" src="images/tilt-icon.webp" width="72" height="72" alt="">Tilt Maze <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+      <p><span data-pt="Inclina o telemóvel para desviar a bola dos espigões. Criei níveis no Tiled, detetei a chegada à meta e guardei os melhores tempos no Firestore.">Tilt your phone to guide a ball past spikes. I designed levels in Tiled, detected when the ball reached the goal and saved personal bests in Firestore.</span></p>
+    </a>
+  </div>
+  <h3 class="more"><span data-pt="Apps e exercícios técnicos">Apps & technical studies</span></h3>
+  <a class="study" href="https://github.com/cristianomonteirotec/DDM-TP1-Cris-Joao-Joao/commit/4a13f09fa0b42d2541d985fb66345c4904f5d974"><strong>Restaurant Bill Splitter</strong><span class="eyebrow">Flutter · <span data-pt="Equipa">Team</span></span><span><span data-pt="Implementei a edição do nome das contas, o tema escuro e o armazenamento local com SharedPreferences.">I added bill renaming, a dark theme and local storage with SharedPreferences.</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <a class="study" href="https://github.com/cristianomonteirotec/ISTEC_Physics_Collisions/commit/83c642347a911501c0523d70d358c4a853bd37e2"><strong><span data-pt="Física e colisões">Physics & collisions</span></strong><span class="eyebrow">Godot · ISTEC</span><span><span data-pt="Converti o gesto de arrastar numa força relativa à câmara.">I translated a drag gesture into a force relative to the camera.</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <a class="study" href="https://github.com/cristianomonteirotec/istec-atividade-state-machine/commit/f88fa0da360cbc469dbeb00a11bdf38b635aa606"><strong><span data-pt="Máquina de estados">Tower state machine</span></strong><span class="eyebrow">Godot · ISTEC</span><span><span data-pt="Adicionei a um exercício de aula uma torre que recolhe e consome recursos e muda de estado quando estes se esgotam.">I extended a class project with a tower that gathers resources, consumes them and reacts when empty.</span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</section>
+<section id="multimedia" class="grid">
+  <div>
+    <div class="eyebrow"><span data-pt="Estágio de 464 horas · Março – julho de 2025">464-hour internship · March – July 2025</span></div>
+    <h2><span data-pt="Multimédia">Multimedia</span></h2>
+    <p><span data-pt="Na Escola Secundária da Senhora da Hora, fotografei eventos, gravei entrevistas e editei vídeos para as redes sociais. Também trabalhei em design gráfico e ajudei a produzir troféus impressos em 3D para o F(H)ORA.">At Escola Secundária da Senhora da Hora, I photographed events, recorded interviews and edited video for social media. I also worked on graphics and helped produce 3D-printed awards for F(H)ORA.</span></p>
+    <p><span data-pt="Continuo a aplicar essa formação nos meus jogos. Em Keep of the Damned, uma cinta metálica à volta da torre indica ao jogador que esta já foi melhorada.">I still use that training when I build games. In Keep of the Damned, a metal band around a tower tells the player it has been upgraded.</span></p>
+    <a class="link" href="keep-of-the-damned.html#model"><span data-pt="Explorar o modelo 3D">Explore the 3D model</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+  <div class="model" data-model>
+    <div class="eyebrow">Blender / <span data-pt="Modelo da torre">Tower model</span></div>
+    <img src="images/tower.webp" width="340" height="340" alt="Keep of the Damned · 3D">
+    <canvas width="640" height="640" hidden aria-label="Keep of the Damned · 3D"></canvas>
+    <div class="settings" hidden>
+      <label><span data-pt="Rodar">Rotate</span> <input type="range" min="0" max="360" value="24"></label>
+      <label><input type="checkbox"> <span data-pt="Melhoria">Upgrade</span></label>
     </div>
-
-    <section id="sobre" class="py-5" aria-labelledby="tituloSobre">
-      <div class="container py-lg-4">
-        <div class="row g-4 g-lg-5">
-          <div class="col-lg-4">
-            <p class="small font-monospace text-primary-emphasis">01 / SOBRE MIM</p>
-            <h2 id="tituloSobre" class="display-5 fw-semibold">O player por trás<br>do código<span class="text-primary-emphasis">.</span></h2>
-          </div>
-          <div class="col-lg-8">
-            <div class="about-identity"><img src="images/eu.jpeg" width="72" height="72" loading="lazy" alt="Retrato de Cristiano Monteiro"><div><strong>Cristiano Monteiro</strong><span>Desenvolvimento com uma base criativa.</span></div><span class="identity-symbol" aria-hidden="true">&lt;/&gt;</span></div>
-            <p class="fs-5">Sou estudante de Desenvolvimento para Dispositivos Móveis no ISTEC Porto, com formação anterior em Multimédia. Gosto de pegar numa ideia e descobrir como a transformar numa experiência funcional e visualmente interessante.</p>
-            <p class="text-body-secondary">O meu percurso passa pela programação, design, edição e modelação 3D. Tenho um interesse especial por Game Development: criar mecânicas, ligar sistemas de gameplay e dar vida a ambientes que convidam à exploração.</p>
-            <p class="text-body-secondary mb-4">Estou a desenvolver estas competências através de projetos práticos. Cada protótipo é uma oportunidade para experimentar, resolver um problema e aprender qualquer coisa nova.</p>
-            <div class="row g-3">
-              <div class="col-md-4"><div class="border-top border-primary pt-3"><span class="font-monospace small text-body-secondary">01</span><h3 class="h6 mt-2">Pensar a experiência</h3><p class="small text-body-secondary mb-0">Da ideia à forma como se usa.</p></div></div>
-              <div class="col-md-4"><div class="border-top border-primary pt-3"><span class="font-monospace small text-body-secondary">02</span><h3 class="h6 mt-2">Construir com lógica</h3><p class="small text-body-secondary mb-0">Um problema de cada vez.</p></div></div>
-              <div class="col-md-4"><div class="border-top border-primary pt-3"><span class="font-monospace small text-body-secondary">03</span><h3 class="h6 mt-2">Experimentar sempre</h3><p class="small text-body-secondary mb-0">Testar, melhorar e voltar a criar.</p></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="projetos" class="projects-section section-space" aria-labelledby="tituloProjetos">
-      <div class="container">
-        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-4 mb-4">
-          <div><p class="eyebrow">02 / PROJETOS SELECIONADOS</p><h2 id="tituloProjetos" class="section-title mb-0">O meu inventário<span>.</span></h2></div>
-          <a class="link-light link-offset-3 small" href="https://github.com/cristianomonteirotec" target="_blank" rel="noopener noreferrer">Explorar GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (abre num novo separador)</span></a>
-        </div>
-        <div class="project-intro"><p class="text-body-secondary mb-0">Jogos, experiências e projetos que me fazem evoluir.</p><div class="project-filters" role="group" aria-label="Filtrar projetos"><button type="button" class="filter-button active" data-filter="all" aria-pressed="true">Todos <span>03</span></button><button type="button" class="filter-button" data-filter="game" aria-pressed="false">Jogos <span>02</span></button><button type="button" class="filter-button" data-filter="web" aria-pressed="false">Web <span>01</span></button></div></div>
-        <p id="estadoProjetos" class="visually-hidden" aria-live="polite">3 projetos apresentados.</p>
-        <div class="row g-4">
-          <div class="col-md-6 col-xl-4 project-item" data-category="game">
-            <article class="project-card h-100">
-              <div class="project-art keep-art"><img src="images/keep-concept.svg" width="640" height="400" alt="Conceito ilustrado de um castelo de fantasia sombria" loading="lazy"><span class="art-label">01 / GODOT · 3D</span><span class="art-caption">CONCEITO VISUAL</span></div>
-              <div class="project-body"><div class="project-tags"><span>GAME DEVELOPMENT</span><span class="project-state">Em desenvolvimento</span></div><h3>Keep of the Damned</h3><p>Defender um reino, uma onda de cada vez. Um tower defense 3D de fantasia sombria, pensado para PC e mobile.</p><div class="tech-list"><span>Godot</span><span>GDScript</span><span>3D</span></div><button class="project-link" type="button" data-bs-toggle="modal" data-bs-target="#projetoKeep">Explorar projeto <span aria-hidden="true">↗</span></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-xl-4 project-item" data-category="game">
-            <article class="project-card h-100">
-              <div class="project-art maze-art"><img src="images/ballmaze-concept.svg" width="640" height="400" alt="Ilustração de um labirinto com uma bola roxa e um objetivo" loading="lazy"><span class="art-label">02 / MOBILE · FÍSICA</span><span class="art-caption">CONCEITO VISUAL</span></div>
-              <div class="project-body"><div class="project-tags"><span>PROJETO ACADÉMICO</span><span class="project-state">PDM</span></div><h3>Ballmaze</h3><p>Inclina o telemóvel. Encontra o caminho. Um jogo de labirintos com física, obstáculos e controlo por acelerómetro.</p><div class="tech-list"><span>Flutter / Dart</span><span>Flame</span><span>Forge2D</span></div><button class="project-link" type="button" data-bs-toggle="modal" data-bs-target="#projetoBallmaze">Explorar projeto <span aria-hidden="true">↗</span></button></div>
-            </article>
-          </div>
-          <div class="col-md-6 col-xl-4 project-item" data-category="web">
-            <article class="project-card h-100">
-              <div class="project-art web-art"><div class="code-preview" aria-hidden="true"><div class="code-dots">● ● ● <span>portfolio.html</span></div><div><span class="code-line">01</span> <b>&lt;developer&gt;</b></div><div><span class="code-line">02</span> &nbsp; name: <em>"Cristiano"</em>,</div><div><span class="code-line">03</span> &nbsp; focus: <em>"game dev"</em>,</div><div><span class="code-line">04</span> &nbsp; curiosity: <strong>∞</strong></div><div><span class="code-line">05</span> <b>&lt;/developer&gt;</b><span class="code-cursor">_</span></div></div><span class="art-label">03 / WEB · PORTFÓLIO</span><span class="art-caption">ESTÁS AQUI</span></div>
-              <div class="project-body"><div class="project-tags"><span>DESENVOLVIMENTO WEB</span><span class="project-state">Projeto pessoal</span></div><h3>O meu espaço digital</h3><p>O ponto de encontro entre código e criatividade. Um portefólio responsivo para reunir projetos, percurso e novas ideias.</p><div class="tech-list"><span>HTML</span><span>Bootstrap 5</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/cristianomonteirotec/Portfolio" target="_blank" rel="noopener noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (abre num novo separador)</span></a></div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="percurso" class="py-5" aria-labelledby="tituloPercurso">
-      <div class="container py-lg-4">
-        <div class="row g-5">
-          <div class="col-lg-5">
-            <p class="small font-monospace text-primary-emphasis">03 / PERCURSO</p>
-            <h2 id="tituloPercurso" class="display-5 fw-semibold mb-4">Cada projeto,<br>um novo nível<span class="text-primary-emphasis">.</span></h2>
-            <p class="text-body-secondary">Uma base criativa em Multimédia, um presente focado no desenvolvimento e a vontade de continuar a ligar os dois mundos.</p>
-            <div class="d-flex flex-wrap gap-2"><span class="badge rounded-pill border border-secondary text-body-secondary px-3 py-2">Programação</span><span class="badge rounded-pill border border-secondary text-body-secondary px-3 py-2">Modelação 3D</span><span class="badge rounded-pill border border-secondary text-body-secondary px-3 py-2">Design</span><span class="badge rounded-pill border border-secondary text-body-secondary px-3 py-2">Edição</span></div>
-          </div>
-          <div class="col-lg-7">
-            <div class="border-start border-primary border-2 ps-4 mb-4"><p class="small font-monospace text-primary-emphasis mb-2">A DESENVOLVER AGORA</p><h3 class="h4">Desenvolvimento para Dispositivos Móveis</h3><p class="text-body-secondary mb-1">CTeSP · ISTEC Porto</p><p class="small text-body-secondary mb-0">Programação, aplicações e projetos práticos.</p></div>
-            <div class="border-start border-secondary border-2 ps-4 mb-5"><p class="small font-monospace text-body-secondary mb-2">A MINHA BASE</p><h3 class="h4">Técnico de Multimédia</h3><p class="text-body-secondary mb-1">Escola Secundária da Senhora da Hora</p><p class="small text-body-secondary mb-0">Imagem, vídeo, design e criação de conteúdos digitais.</p></div>
-            <div class="accordion" id="maisSobreMim">
-              <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#interesses" aria-expanded="false" aria-controls="interesses">Fora do editor</button></h3><div id="interesses" class="accordion-collapse collapse" data-bs-parent="#maisSobreMim"><div class="accordion-body"><p>Gaming, Game Development, edição e guitarra fazem parte do meu tempo livre.</p><p class="small text-body-secondary mb-0">Quero aprofundar a programação, melhorar a minha visão artística na modelação 3D e aprender novos acordes de guitarra.</p></div></div></div>
-              <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fontes" aria-expanded="false" aria-controls="fontes">Onde aprendo e encontro inspiração</button></h3><div id="fontes" class="accordion-collapse collapse" data-bs-parent="#maisSobreMim"><div class="accordion-body"><ul class="list-unstyled mb-0"><li class="mb-3"><a class="link-primary link-offset-2" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube ↗<span class="visually-hidden"> (abre num novo separador)</span></a><p class="small text-body-secondary mb-0">Tutoriais de programação, Game Dev, design e modelação 3D.</p></li><li class="mb-3"><a class="link-primary link-offset-2" href="https://www.reddit.com" target="_blank" rel="noopener noreferrer">Reddit ↗<span class="visually-hidden"> (abre num novo separador)</span></a><p class="small text-body-secondary mb-0">Discussões, dúvidas técnicas e projetos da comunidade.</p></li><li><a class="link-primary link-offset-2" href="https://www.udemy.com" target="_blank" rel="noopener noreferrer">Udemy ↗<span class="visually-hidden"> (abre num novo separador)</span></a><p class="small text-body-secondary mb-0">Cursos para explorar ferramentas e consolidar competências.</p></li></ul></div></div></div>
-              <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#horario" aria-expanded="false" aria-controls="horario">O meu horário académico</button></h3><div id="horario" class="accordion-collapse collapse" data-bs-parent="#maisSobreMim"><div class="accordion-body"><p id="ajudaHorario" class="small text-body-secondary">Em ecrãs pequenos, desliza a tabela para o lado.</p><div class="table-responsive" role="region" aria-label="Horário semanal" aria-describedby="ajudaHorario" tabindex="0"><table class="table table-sm table-striped align-middle text-nowrap"><caption>Horário académico do portefólio original.</caption><thead><tr><th scope="col">Hora</th><th scope="col">Segunda</th><th scope="col">Terça</th><th scope="col">Quarta</th><th scope="col">Quinta</th><th scope="col">Sexta</th></tr></thead><tbody><tr><th scope="row">09h–11h</th><td>—</td><td>—</td><td>—</td><td>Programação Web</td><td>CDJD</td></tr><tr><th scope="row">11h–13h</th><td>—</td><td>—</td><td>—</td><td>Programação Web</td><td>CDJD</td></tr><tr><th scope="row">13h–14h</th><td colspan="5" class="text-center text-body-secondary">Pausa</td></tr><tr><th scope="row">14h–16h</th><td>Marketing Digital</td><td>Empreendedorismo</td><td>PDM III</td><td>—</td><td>Projeto</td></tr><tr><th scope="row">16h–18h</th><td>Marketing Digital</td><td>Empreendedorismo</td><td>PDM III</td><td>—</td><td>Projeto</td></tr></tbody></table></div></div></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto" class="py-5 bg-body-tertiary border-top border-secondary-subtle" aria-labelledby="tituloContacto">
-      <div class="container py-lg-4">
-        <div class="row g-5">
-          <div class="col-lg-5">
-            <p class="small font-monospace text-primary-emphasis">04 / CONTACTO</p>
-            <h2 id="tituloContacto" class="display-5 fw-semibold mb-4">Próxima missão?<br><span class="text-primary-emphasis">Vamos conversar.</span></h2>
-            <p class="text-body-secondary mb-4">Um projeto, uma colaboração ou uma boa conversa sobre desenvolvimento. O primeiro passo pode ser uma mensagem.</p>
-            <a class="link-light link-offset-3 text-break" href="mailto:cristiano.monteiro.2025091@my.istec.pt">cristiano.monteiro.2025091@my.istec.pt <span aria-hidden="true">↗</span></a>
-            <p class="mt-3"><a class="link-secondary link-offset-3" href="https://github.com/cristianomonteirotec" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (abre num novo separador)</span></a></p>
-          </div>
-          <div class="col-lg-7">
-            <form id="formularioContacto" class="border border-secondary-subtle rounded-4 bg-body p-4 p-md-5" action="mailto:cristiano.monteiro.tec@gmail.com" method="post" enctype="text/plain" aria-describedby="notaContacto">
-              <div class="row g-3">
-                <div class="col-md-6"><label class="form-label" for="nome">O teu nome <span class="text-primary-emphasis" aria-hidden="true">*</span></label><input class="form-control" id="nome" name="nome" type="text" autocomplete="name" placeholder="Como te chamas?" required minlength="2" maxlength="100"><div class="invalid-feedback">Escreve o teu nome (pelo menos 2 caracteres).</div></div>
-                <div class="col-md-6"><label class="form-label" for="email">O teu email <span class="text-primary-emphasis" aria-hidden="true">*</span></label><input class="form-control" id="email" name="email" type="email" autocomplete="email" placeholder="ola@exemplo.pt" required maxlength="254"><div class="invalid-feedback">Introduz um endereço de email válido.</div></div>
-                <div class="col-12"><label class="form-label" for="assunto">Sobre o que vamos falar? <span class="text-primary-emphasis" aria-hidden="true">*</span></label><select class="form-select" id="assunto" name="assunto" required><option value="" selected disabled>Escolhe um assunto</option><option>Projeto ou colaboração</option><option>Oportunidade de estágio</option><option>Game Development</option><option>Outra ideia</option></select><div class="invalid-feedback">Escolhe um assunto para a mensagem.</div></div>
-                <div class="col-12"><label class="form-label" for="mensagem">A tua mensagem <span class="text-primary-emphasis" aria-hidden("true">*</span></label><textarea class("form-control") id("mensagem") name("mensagem") rows("5") placeholder("Conta-me um pouco sobre a tua ideia…") required minlength("10") maxlength("2000") aria-describedby("ajudaMensagem")></textarea><div class("invalid-feedback")>Escreve uma mensagem entre 10 e 2000 caracteres.</div><div id("ajudaMensagem") class("form-text")>Entre 10 e 2000 caracteres. Os campos com * são obrigatórios.</div></div>
-                <div class="col-12"><button class="btn btn-primary btn-lg w-100" type="submit">Preparar email <span aria-hidden="true">↗</span></button></div>
-                <div class="col-12"><p id="notaContacto" class="small text-body-secondary mb-0">O formulário abre a tua aplicação de email com a mensagem preenchida. Revê e conclui o envio nessa aplicação.</p></div>
-                <div class="col-12 d-none" id="resultadoContacto" role="status" aria-live="polite" aria-atomic="true"><div class="alert alert-info mb-0"><p class="mb-2">Pedimos a abertura da tua aplicação de email. A mensagem ainda precisa de ser enviada por ti.</p><p class="small mb-2">Não abriu? Copia a mensagem e envia-a para o endereço ao lado.</p><div class="d-flex flex-wrap gap-2"><button class="btn btn-sm btn-outline-info" id="copiarMensagem" type="button">Copiar mensagem</button><button class="btn btn-sm btn-outline-info" type="button" data-bs-toggle="collapse" data-bs-target="#textoPreparado" aria-expanded="false" aria-controls="textoPreparado">Ver mensagem</button></div><div id="textoPreparado" class="collapse mt-3"><label class="form-label small" for="emailPreparado">Mensagem pronta a copiar</label><textarea class="form-control font-monospace" id="emailPreparado" rows="8" readonly></textarea></div><p class="small mt-2 mb-0" id="estadoCopia" aria-live="polite"></p></div></div>
-              </div>
-            </form>
-            <noscript><p class="alert alert-info mt-3">Sem JavaScript, este formulário usa a aplicação de email configurada no dispositivo. Também podes contactar-me diretamente pelo endereço apresentado.</p></noscript>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="border-top border-secondary-subtle py-4">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
-      <div><p class="fw-semibold mb-1">Cristiano Monteiro<span class="text-primary-emphasis">.</span></p><p class="small text-body-secondary mb-0">© <span id="anoAtual">2026</span> · Programação Web · Construído com Bootstrap 5.</p></div>
-      <a class="link-light link-offset-3 small" href="#top">De volta ao início <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
-
-  <div class="modal fade" id="projetoKeep" tabindex="-1" aria-labelledby="tituloKeep" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content rounded-4"><div class="modal-header"><h2 class="modal-title fs-4" id="tituloKeep">Keep of the Damned</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fechar"></button></div><div class="modal-body p-4"><span class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-3">Projeto em desenvolvimento</span><p class="lead">Defender um reino. Uma decisão de cada vez.</p><p>Um tower defense 3D de fantasia sombria, pensado para PC e dispositivos móveis. O projeto explora a colocação de torres, ondas de inimigos e decisões estratégicas.</p><h3 class="h6 mt-4">O que estou a explorar</h3><ul class="text-body-secondary"><li>Um núcleo de tower defense: torres, inimigos, dano e ondas.</li><li>Interações por clique e toque.</li><li>A ligação entre gameplay, ambientes 3D e interface.</li></ul><p class="small text-body-secondary mb-0">Tecnologias: Godot e GDScript. O projeto está em desenvolvimento e ainda não tem uma versão pública disponível.</p></div><div class="modal-footer"><button class="btn btn-outline-light" type="button" data-bs-dismiss="modal">Voltar aos projetos</button></div></div></div></div>
-  <div class="modal fade" id="projetoBallmaze" tabindex="-1" aria-labelledby="tituloBallmaze" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content rounded-4"><div class="modal-header"><h2 class="modal-title fs-4" id="tituloBallmaze">Ballmaze</h2><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fechar"></button></div><div class="modal-body p-4"><span class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle mb-3">Projeto académico · PDM</span><p class="lead">O caminho certo está nas tuas mãos.</p><p>Um jogo mobile de labirintos desenvolvido para PDM. A inclinação do telemóvel controla uma bola com física: o desafio é encontrar o caminho até ao objetivo, evitando paredes e espinhos.</p><h3 class="h6 mt-4">O que trabalhei neste projeto</h3><ul class="text-body-secondary"><li>Controlo por acelerómetro com sensors_plus.</li><li>Física e colisões com Flame e Forge2D.</li><li>Níveis construídos no Tiled, com paredes, obstáculos e objetivo.</li><li>Cronómetro, condição de vitória e progressão entre níveis.</li></ul><p class="small text-body-secondary mb-0">Tecnologias: Flutter, Dart, Flame, Forge2D, Tiled e sensors_plus.</p></div><div class="modal-footer"><button class="btn btn-outline-light" type="button" data-bs-dismiss="modal">Voltar aos projetos</button></div></div></div></div>
-</body>
-</html>
+  </div>
+</section>
+<section id="about" class="grid">
+  <img loading="lazy" src="images/cristiano.webp" width="1122" height="1402" alt="Cristiano Monteiro">
+  <div><h2><span data-pt="Sobre mim">About me</span></h2>
+    <p><span data-pt="Vivo no Porto e procuro um estágio internacional em desenvolvimento de jogos onde possa trabalhar em mecânicas de jogo e aprender com a equipa. Também me interessam o desenvolvimento móvel e a engenharia de software.">I’m based in Porto, Portugal. I’m looking for an international game development internship where I can work on gameplay and learn from a team. I’m also interested in mobile development and software engineering.</span></p>
+    <p><span data-pt="Dou preferência ao trabalho remoto e estou aberto a regimes híbridos com deslocações a partir do Porto.">I prefer remote work and can consider hybrid roles within reach of Porto.</span></p>
+    <h3><span data-pt="Formação">Education</span></h3>
+    <p><strong>ISTEC Porto · <span data-pt="2025 – presente">2025 – present</span></strong><br><span data-pt="CTeSP em Desenvolvimento para Dispositivos Móveis">CTeSP in Mobile Application Development</span></p>
+    <p><strong>Escola Secundária da Senhora da Hora · 2022 – 2025</strong><br><span data-pt="Curso Profissional de Técnico de Multimédia">Professional qualification in Multimedia</span></p>
+  </div>
+</section>
+</main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow status"><span data-pt="Disponível para estágio">Open to internships</span></div>
+  <h2><span data-pt="Vamos falar">Get in touch</span></h2>
+  <div class="address"><a href="mailto:cristiano.monteiro.tec@gmail.com">cristiano.monteiro.tec@gmail.com</a><button hidden id="copy"><span data-pt="Copiar email">Copy email</span></button><span role="status" id="feedback"></span></div>
+  <div class="actions"><a class="btn primary" data-cv href="images/Cristiano-Monteiro-EN.pdf" download><span data-pt="Obter CV">Get CV</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v14m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></a><a class="btn git" href="https://github.com/cristianomonteirotec"><svg viewBox="0 0 48 48" width="19" height="19" aria-hidden="true"><use href="images/tools.svg#github"/></svg>GitHub</a><a class="btn in" href="https://www.linkedin.com/in/cristiano-monteiro-3b4a32410/"><b aria-hidden="true">in</b>LinkedIn</a><a class="btn" href="mailto:cristiano.monteiro.tec@gmail.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h20v14H2zm0 0 10 8L22 5"/></svg>Email</a></div>
+  <div class="row end"><span>© Cristiano Monteiro</span><a href="#top"><span data-pt="Voltar ao topo">Back to top</span> ↑</a></div>
+</div></footer>
+</body></html>

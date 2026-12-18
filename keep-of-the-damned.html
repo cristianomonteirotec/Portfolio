@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keep of the Damned · Cristiano Monteiro</title>
+  <meta name="description" content="Solo 3D tower defense prototype built in Godot 4 for Windows and Android. See the combat systems and interactive tower model.">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="tower.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main"><span data-pt="Saltar para o conteúdo">Skip to content</span></a>
+<header class="wrap">
+  <a class="brand" href="index.html"><svg aria-hidden="true" width="47" height="26" viewBox="0 0 47 26"><path fill="currentColor" d="M0 2h14v5H5v12h9v5H0zm17 0h5l6 9 6-9h5v22h-5V11l-6 9-6-9v13h-5z"/><path fill="var(--blue)" d="M42 19h5v5h-5z"/></svg>Cristiano Monteiro</a>
+  <nav><a href="index.html#work"><span data-pt="Projetos">Work</span></a><a href="index.html#multimedia"><span data-pt="Multimédia">Multimedia</span></a><a href="index.html#about"><span data-pt="Sobre mim">About</span></a></nav>
+  <div class="langs"><button lang="en" aria-label="English" aria-pressed="true">EN</button><button lang="pt-PT" aria-label="Português" aria-pressed="false">PT</button></div>
+  <a class="btn git" href="#contact"><span data-pt="Contacto">Get in touch</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main id="main" class="wrap">
+<section class="case castle">
+  <div>
+    <a class="back" href="index.html#work">← <span data-pt="Projetos">Selected work</span></a>
+    <div class="eyebrow"><span data-pt="Projeto individual / v0.5 em desenvolvimento">Solo project / v0.5 in development</span></div>
+    <h1>Keep of the Damned</h1>
+    <p><span data-pt="Um protótipo individual de defesa por torres em 3D para Windows e Android. Defende o portão durante três vagas e decide como gastar as moedas que ganhas.">A solo 3D tower defense prototype for Windows and Android. Defend the gate through three waves and decide where to spend the coins you earn.</span></p>
+    <strong>Godot 4 · GDScript · Blender</strong>
+    <a class="btn" href="https://github.com/cristianomonteirotec/keep-of-the-damned"><span data-pt="Ver código no GitHub">View source on GitHub</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+  <div class="art keep"><img src="images/fortress.webp" width="940" height="857" alt="Keep of the Damned"></div>
+</section>
+<section id="systems">
+  <div class="eyebrow"><span data-pt="Protótipo / mecânicas">Prototype / gameplay</span></div>
+  <h2><span data-pt="Como funciona a defesa">How the defense works</span></h2>
+  <div class="notes">
+    <article><h3><span data-pt="Construir ou melhorar">Build or upgrade</span></h3><p><span data-pt="Criei uma loja onde o jogador pode colocar uma torre normal ou pesada num ponto predefinido. Também pode gastar moedas para aumentar o dano de uma torre existente.">I built a shop where players can put a standard or heavy tower on a marked spot. Spending coins on an upgrade instead increases the damage of an existing tower.</span></p></article>
+    <article><h3><span data-pt="Atacar inimigos">Target enemies</span></h3><p><span data-pt="As torres atacam automaticamente os inimigos ao alcance. A torre pesada causa mais dano, mas dispara com menor frequência. Cada inimigo derrotado rende uma moeda.">Towers automatically target enemies in range. A heavy tower hits harder but fires less often. Defeating an enemy earns a coin for the next purchase.</span></p></article>
+    <article><h3><span data-pt="Defender o portão">Hold the gate</span></h3><p><span data-pt="Aumento o número de inimigos e a sua vida a cada vaga. Os que passam causam dano ao portão. O jogador vence se o portão resistir à última vaga e pode recomeçar em caso de derrota.">I increase both enemy count and health with each wave. Enemies that get through damage the gate. If it survives the final wave, the player wins. If it falls, the player can restart.</span></p></article>
+  </div>
+</section>
+<section class="grid" id="model">
+  <div class="model" data-model>
+    <div class="eyebrow">Blender / <span data-pt="Modelo da torre">Tower model</span></div>
+    <img src="images/tower.webp" width="340" height="340" alt="Keep of the Damned · 3D">
+    <canvas width="640" height="640" hidden aria-label="Keep of the Damned · 3D"></canvas>
+    <div class="settings" hidden>
+      <label><span data-pt="Rodar">Rotate</span> <input type="range" min="0" max="360" value="24"></label>
+      <label><input type="checkbox"> <span data-pt="Melhoria">Upgrade</span></label>
+    </div>
+  </div>
+  <div>
+    <div class="eyebrow">Blender / Godot 4</div>
+    <h2><span data-pt="Uma melhoria visível">An upgrade you can see</span></h2>
+    <p><span data-pt="Modelei a torre e a cinta metálica como malhas separadas no Blender. No Godot, a melhoria altera o dano e torna a cinta visível. Assim, é possível identificar a torre melhorada sem abrir a loja.">I modelled the tower and its metal band as separate meshes in Blender. In Godot, the upgrade changes the damage value and reveals the band, so players can tell which tower they’ve upgraded without opening the shop.</span></p>
+    <p><span data-pt="Este visualizador usa o modelo 3D do jogo com iluminação própria.">This viewer uses the game’s 3D model with its own lighting.</span></p>
+    <a download class="link" href="images/tower.glb"><span data-pt="Descarregar o modelo original (.glb)">Download the original model (.glb)</span> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </div>
+</section>
+<!-- Add verified media and a dated entry here when available. Remove hidden from populated sections only. -->
+<section id="gallery" hidden><h2><span data-pt="Imagens do jogo">Gameplay</span></h2></section>
+<section id="devlog" hidden><h2><span data-pt="Diário de desenvolvimento">Development log</span></h2></section>
+<section id="prototype" hidden><h2><span data-pt="Jogar no itch.io">Play on itch.io</span></h2></section>
+<section class="row"><a class="link" href="index.html#work">← <span data-pt="Todos os projetos">All work</span></a><a class="link" href="tilt-maze.html">Tilt Maze <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></section>
+</main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow status"><span data-pt="Disponível para estágio">Open to internships</span></div>
+  <h2><span data-pt="Vamos falar">Get in touch</span></h2>
+  <div class="address"><a href="mailto:cristiano.monteiro.tec@gmail.com">cristiano.monteiro.tec@gmail.com</a><button hidden id="copy"><span data-pt="Copiar email">Copy email</span></button><span role="status" id="feedback"></span></div>
+  <div class="actions"><a class="btn primary" data-cv href="images/Cristiano-Monteiro-EN.pdf" download><span data-pt="Obter CV">Get CV</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v14m-5-5 5 5 5-5M4 17v4h16v-4"/></svg></a><a class="btn git" href="https://github.com/cristianomonteirotec"><svg viewBox="0 0 48 48" width="19" height="19" aria-hidden="true"><use href="images/tools.svg#github"/></svg>GitHub</a><a class="btn in" href="https://www.linkedin.com/in/cristiano-monteiro-3b4a32410/"><b aria-hidden="true">in</b>LinkedIn</a><a class="btn" href="mailto:cristiano.monteiro.tec@gmail.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h20v14H2zm0 0 10 8L22 5"/></svg>Email</a></div>
+  <div class="row end"><span>© Cristiano Monteiro</span><a href="#top"><span data-pt="Voltar ao topo">Back to top</span> ↑</a></div>
+</div></footer>
+</body></html>
